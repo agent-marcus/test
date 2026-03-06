@@ -1,0 +1,22 @@
+{
+  "name": "test",
+  "template": "ki-admin",
+  "agent_config": {
+    "language": "typescript",
+    "runtime": "node",
+    "test_command": "echo 'No tests configured — add vitest'",
+    "typecheck_command": "tsc -b",
+    "lint_command": "eslint .",
+    "build_command": "tsc -b && vite build",
+    "source_dirs": [
+      "src/"
+    ],
+    "file_extensions": [
+      ".ts",
+      ".tsx",
+      ".scss"
+    ]
+  },
+  "createdAt": "2026-03-06T03:23:42.216Z",
+  "concurrency": 3
+}
